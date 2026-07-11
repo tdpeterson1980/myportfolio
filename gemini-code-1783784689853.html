@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tia Loehnert — User Experience & Product Leader</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Material Icons & Fonts (Roboto + Roboto Flex for dynamic M3 scaling) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+
+    <script>
+        // Custom dynamic color system token definitions matching Google Material 3 spec
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Roboto', 'Roboto Flex', 'sans-serif'],
+                    },
+                    colors: {
+                        // Material 3 Baseline Light Dynamic Scheme Archetype
+                        m3: {
+                            primary: '#0061A4',
+                            onPrimary: '#FFFFFF',
+                            primaryContainer: '#D1E4FF',
+                            onPrimaryContainer: '#001D36',
+                            surface: '#F8F9FF',
+                            onSurface: '#191C20',
+                            surfaceVariant: '#DFE2EB',
+                            onSurfaceVariant: '#43474E',
+                            outline: '#73777F',
+                            outlineVariant: '#C3C7D0',
+                            secondaryContainer: '#D1E4FF',
+                            onSecondaryContainer: '#001D36'
+                        }
+                    },
+                    boxShadow: {
+                        // Strict M3 Elevation Level 1 & 2 Specs
+                        'm3-1': '0px 1px 3px 1px rgba(0, 0, 0, 0.15), 0px 1px 2px 0px rgba(0, 0, 0, 0.30)',
+                        'm3-2': '0px 2px 6px 2px rgba(0, 0, 0, 0.15), 0px 1px 2px 0px rgba(0, 0, 0, 0.30)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-m3-surface text-m3-onSurface min-h-screen flex items-center justify-center p-4 md:p-8 antialiased">
+
+    <!-- Material 3 Standard Structural Component Card Surface -->
+    <div class="bg-white rounded-[28px] p-8 md:p-12 max-w-6xl w-full shadow-m3-1 hover:shadow-m3-2 transition-shadow duration-300 grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16 border border-m3-outlineVariant/30">
+        
+        <!-- LEFT SYSTEM COLUMN: Profile Header & Affiliated Brands -->
+        <div class="flex flex-col justify-between space-y-8">
+            <div>
+                <!-- Brand Headline Block -->
+                <h1 class="text-4xl font-bold tracking-tight text-m3-onSurface font-sans font-[700]">Tia Loehnert</h1>
+                <h2 class="text-xl font-medium text-m3-primary mt-2 tracking-wide font-[500]">User Experience & Product Leader</h2>
+                
+                <!-- Intentional Purpose-Driven Bio Text Frame -->
+                <p class="text-m3-onSurfaceVariant mt-6 leading-relaxed text-base font-[400] tracking-wide">
+                    I’m a product leader dedicated to turning real user insights into high-impact digital products. I focus on the core of great product management: refining features, aligning requirements to actual human needs, and driving toward measurable outcomes. I am at my best when I am close to the product, optimization, and the user experience.
+                </p>
+                
+                <!-- Profile Image Avatar & Company Tokens Interface Structure -->
+                <div class="mt-8 flex flex-col sm:flex-row items-center gap-6">
+                    <!-- Profile Frame Container (M3 Shape Target Circle) -->
+                    <div class="w-36 h-36 rounded-full overflow-hidden flex-shrink-0 shadow-m3-1 ring-4 ring-m3-primaryContainer">
+                        <img 
+                            src="https://media.licdn.com/dms/image/v2/D5603AQGyhV2bO2mASA/profile-displayphoto-crop_800_800/B56ZulqtLlKYAI-/0/1768010994854?e=1785369600&v=beta&t=SgGmrIkIafzPZuuj2_VIjyoHi6n3ciW7xZ7EB7NR43M" 
+                            alt="Tia Loehnert" 
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                    
+                    <!-- Clean Organic Brand Badge Grid Layout -->
+                    <div class="flex flex-wrap gap-2 justify-center sm:justify-start">
+                        <span class="px-3 py-1.5 bg-m3-surface border border-m3-outlineVariant rounded-lg text-xs font-medium text-m3-onSurfaceVariant transition hover:bg-m3-primaryContainer/20">Arizona State University</span>
+                        <span class="px-3 py-1.5 bg-m3-surface border border-m3-outlineVariant rounded-lg text-xs font-medium text-m3-onSurfaceVariant transition hover:bg-m3-primaryContainer/20">University of Arizona</span>
+                        <span class="px-3 py-1.5 bg-m3-surface border border-m3-outlineVariant rounded-lg text-xs font-medium text-m3-onSurfaceVariant transition hover:bg-m3-primaryContainer/20">Intuit, Inc.</span>
+                        <span class="px-3 py-1.5 bg-m3-surface border border-m3-outlineVariant rounded-lg text-xs font-medium text-m3-onSurfaceVariant transition hover:bg-m3-primaryContainer/20">Comcast</span>
+                        <span class="px-3 py-1.5 bg-m3-surface border border-m3-outlineVariant rounded-lg text-xs font-medium text-m3-onSurfaceVariant transition hover:bg-m3-primaryContainer/20">Quicken, LLC</span>
+                        <span class="px-3 py-1.5 bg-m3-surface border border-m3-outlineVariant rounded-lg text-xs font-medium text-m3-onSurfaceVariant transition hover:bg-m3-primaryContainer/20">Casual Astronaut</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Professional Link Layout Base Component -->
+            <div class="flex flex-wrap items-center gap-6 pt-4 border-t border-m3-outlineVariant/20">
+                <a href="https://medium.com/@tdpeterson1980" target="_blank" class="inline-flex items-center text-m3-primary font-medium hover:text-m3-onPrimaryContainer transition text-sm tracking-wide gap-1 group">
+                    Find me on Medium 
+                    <span class="material-icons-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                </a>
+                <a href="https://www.linkedin.com/in/tdp1/" target="_blank" class="inline-flex items-center text-m3-primary font-medium hover:text-m3-onPrimaryContainer transition text-sm tracking-wide gap-1 group">
+                    Find me on LinkedIn 
+                    <span class="material-icons-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- RIGHT SYSTEM COLUMN: Functional Core Capabilities & Thought Leadership -->
+        <div class="flex flex-col justify-between space-y-8 md:border-l md:border-m3-outlineVariant/30 md:pl-8 lg:pl-12">
+            
+            <!-- Expertise Segment Framework -->
+            <div>
+                <h3 class="text-lg font-bold text-m3-onSurface font-sans tracking-wide mb-2 flex items-center gap-2">
+                    <span class="material-icons-outlined text-m3-primary">insights</span>
+                    Core Expertise
+                </h3>
+                <p class="text-m3-onSurfaceVariant text-sm leading-relaxed mb-4 font-[400]">
+                    20+ years of leading technical initiatives, shaping user experience, and translating complex analysis into high-impact digital products:
+                </p>
+                
+                <!-- M3 List Items Custom Component Frame -->
+                <ul class="space-y-2.5 text-m3-onSurface text-sm font-medium tracking-wide">
+                    <li class="flex items-center bg-m3-surface px-3 py-2 rounded-xl border border-m3-outlineVariant/20">
+                        <span class="w-1.5 h-1.5 bg-m3-primary rounded-full mr-3 flex-shrink-0"></span>Product Leadership
+                    </li>
+                    <li class="flex items-center bg-m3-surface px-3 py-2 rounded-xl border border-m3-outlineVariant/20">
+                        <span class="w-1.5 h-1.5 bg-m3-primary rounded-full mr-3 flex-shrink-0"></span>UX Strategy & Requirements
+                    </li>
+                    <li class="flex items-center bg-m3-surface px-3 py-2 rounded-xl border border-m3-outlineVariant/20">
+                        <span class="w-1.5 h-1.5 bg-m3-primary rounded-full mr-3 flex-shrink-0"></span>Business Analysis
+                    </li>
+                    <li class="flex items-center bg-m3-surface px-3 py-2 rounded-xl border border-m3-outlineVariant/20">
+                        <span class="w-1.5 h-1.5 bg-m3-primary rounded-full mr-3 flex-shrink-0"></span>Digital Technology Management
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Public Presentation Index Grid Section -->
+            <div>
+                <h3 class="text-lg font-bold text-m3-onSurface font-sans tracking-wide mb-4 flex items-center gap-2">
+                    <span class="material-icons-outlined text-m3-primary">record_voice_over</span>
+                    Speaking & Training
+                </h3>
+                <ul class="space-y-4 text-m3-onSurfaceVariant text-sm">
+                    <li class="flex items-start gap-3">
+                        <span class="material-icons-outlined text-m3-primary text-base mt-0.5">campaign</span>
+                        <div>
+                            <strong class="text-m3-onSurface font-medium">"Making Impact Visible with Data: Using AI to Tell a Compelling Story"</strong> 
+                            <span class="block text-m3-outline text-xs mt-0.5">eduWeb Summit 2026</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-icons-outlined text-m3-primary text-base mt-0.5">campaign</span>
+                        <div>
+                            <strong class="text-m3-onSurface font-medium">"The KPI Selection Workshop"</strong> 
+                            <span class="block text-m3-outline text-xs mt-0.5">ASU OECoP Maximizing Your Resources Conference 2026</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-icons-outlined text-m3-primary text-base mt-0.5">campaign</span>
+                        <div>
+                            <strong class="text-m3-onSurface font-medium">"From Stuck to Success: Using Gap Analysis to Level Up"</strong> 
+                            <span class="block text-m3-outline text-xs mt-0.5">ASU OECoP 2025</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-icons-outlined text-m3-primary text-base mt-0.5">campaign</span>
+                        <div>
+                            <strong class="text-m3-onSurface font-medium">"Utilizing ASU tools to create an interactive dashboard"</strong> 
+                            <span class="block text-m3-outline text-xs mt-0.5">ASU Data Conference 2023</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Primary Call to Action Footer Wrapper (M3 Pill Button Implementation) -->
+            <div class="text-right pt-4 border-t border-m3-outlineVariant/20">
+                <a href="mailto:tdpeterson1980@gmail.com" class="inline-flex items-center justify-center bg-m3-primary text-m3-onPrimary font-medium px-6 py-2.5 rounded-full hover:bg-m3-primary/90 hover:shadow-m3-2 transition duration-200 text-sm tracking-wide gap-2">
+                    <span class="material-icons-outlined text-base">mail</span>
+                    Email me
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
